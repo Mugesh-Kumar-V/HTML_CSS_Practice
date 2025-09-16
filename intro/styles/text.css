@@ -1,0 +1,67 @@
+p{
+    font-family: Roboto;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.video-title{
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    width: 500px;
+    line-height: 35px;
+}
+
+.video-status{
+    font-size: 15px;
+    color: grey;
+    margin-top: 7px;
+}
+
+.video-author{
+    font-size: 16px;
+    color:brown;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.video-desc{
+    font-size: 16px;
+    color: black;
+    margin-top: 20px;
+    width: 700px;
+}
+
+.apple-text{
+    font-size: 20px;
+    background-color: rgb(204, 54, 54);
+    color: white;
+    margin-top: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+    text-decoration:underline;
+}
+
+.register{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.register2{
+    font-style: italic;
+}
+
+.span{
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.span:hover{
+    color: brown;
+    cursor: pointer;
+}
+
+.span:active{
+    color: darkgoldenrod;
+    opacity: 0.7;
+}
